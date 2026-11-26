@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運動與健康促進研究室 | Exercise & Promoting Health - Prof. Tsung-I Chen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body.large-text { font-size: 1.125rem; }
+        .tab-active {
+            background-color: #0f766e;
+            color: #ffffff;
+            border-color: #0f766e;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand -->
+                <a href="#home" class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-brand-700 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                        EPH
+                    </div>
+                    <div>
+                        <span class="block font-bold text-slate-900 leading-tight" data-i18n="nav_title">運動與健康促進</span>
+                        <span class="block text-xs text-slate-500 font-medium">Exercise & Promoting Health</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-brand-700 transition" data-i18n="nav_about">關於教授</a>
+                    <a href="#research" class="hover:text-brand-700 transition" data-i18n="nav_research">學術研究</a>
+                    <a href="#service" class="hover:text-brand-700 transition" data-i18n="nav_service">學術服務</a>
+                    <a href="#teaching" class="hover:text-brand-700 transition" data-i18n="nav_teaching">課程教學</a>
+                    <a href="#outreach" class="hover:text-brand-700 transition" data-i18n="nav_outreach">社區與國際推廣</a>
+                </nav>
+
+                <!-- Utility Buttons -->
+                <div class="flex items-center space-x-2">
+                    <button id="fontToggle" onclick="toggleFontSize()" title="切換字體大小 / Font Size"
+                        class="px-2.5 py-1.5 text-xs font-semibold rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 transition">
+                        A+
+                    </button>
+                    <button id="langToggle" onclick="toggleLanguage()"
+                        class="px-3 py-1.5 text-xs font-semibold rounded-md bg-brand-700 text-white hover:bg-brand-800 transition shadow-sm">
+                        EN / 繁中
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 text-white py-20 lg:py-28 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-brand-700/60 border border-brand-500/40 text-brand-100 text-xs font-medium mb-6">
+                    <span data-i18n="hero_badge">慈濟大學體育教學中心 ｜ Center for Physical Education, Tzu Chi University</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-6" data-i18n="hero_headline">
+                    從運動生理實證到高齡健康老化
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-200 leading-relaxed mb-8" data-i18n="hero_subheadline">
+                    Translating Exercise Physiology &amp; Muscle Science into Evidence-Based Health Promotion and Healthy Aging.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#research" class="px-6 py-3 rounded-lg bg-white text-brand-900 font-semibold text-sm hover:bg-brand-50 transition shadow" data-i18n="hero_cta_research">
+                        瀏覽學術著作與計畫
+                    </a>
+                    <a href="https://hlja36.github.io/Adaptive-Sports/" target="_blank" rel="noopener"
+                       class="px-6 py-3 rounded-lg bg-brand-600/90 border border-brand-400/50 text-white font-semibold text-sm hover:bg-brand-600 transition shadow flex items-center gap-2">
+                        <span data-i18n="hero_cta_portal">長者適性運動數位管理系統</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Metrics Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 pt-10 border-t border-white/15">
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 border border-white/10">
+                    <div class="text-3xl font-bold text-white">16+</div>
+                    <div class="text-sm text-brand-100 mt-1" data-i18n="stat_papers">SCI / TSSCI 國內外期刊論文</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 border border-white/10">
+                    <div class="text-3xl font-bold text-white">17</div>
+                    <div class="text-sm text-brand-100 mt-1" data-i18n="stat_reviews">國際與國內期刊／計畫審查</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 border border-white/10">
+                    <div class="text-3xl font-bold text-white">ECSS</div>
+                    <div class="text-sm text-brand-100 mt-1" data-i18n="stat_ecss">連續獲選歐洲運動科學年會發表</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 border border-white/10">
+                    <div class="text-3xl font-bold text-white">CL-14-0028</div>
+                    <div class="text-sm text-brand-100 mt-1" data-i18n="stat_mohw">衛福部延緩失能方案主持人</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-10 items-start">
+                <div class="lg:col-span-1 bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-700 text-white flex items-center justify-center text-2xl font-bold mb-4">
+                        陳
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-900">陳聰毅 教授</h2>
+                    <p class="text-sm font-medium text-brand-700 mt-1">Tsung-I Chen, Ph.D.</p>
+                    <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="about_affiliation">
+                        慈濟大學 體育教學中心 教授（曾任中心主任）<br>
+                        慈濟大學醫學科學研究所博士
+                    </p>
+                    <div class="mt-5 pt-5 border-t border-slate-200 space-y-2 text-sm">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-500">Email:</span>
+                            <a href="mailto:tichen@gms.tcu.edu.tw" class="font-mono text-brand-700 hover:underline">tichen@gms.tcu.edu.tw</a>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-500">Location:</span>
+                            <span class="text-slate-700">Hualien, Taiwan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="about_heading">學術簡介與研究主軸</h3>
+                        <p class="text-slate-600 leading-relaxed" data-i18n="about_bio">
+                            陳聰毅教授致力於將基礎運動生理學與分子細胞機制轉化為臨床與社區健康促進實務。早期研究聚焦於間歇性低氧、睡眠呼吸中止症與心肌纖維化之運動保護機制（包含鈉氫離子交換蛋白 NHE-1、細胞內鋅離子調控及肌肉激素 Irisin）；近年則深耕高齡者等速與快速動態肌力訓練、高血壓血壓調控、骨質密度（BMD）統合分析，並主持衛福部「長者適性運動」預防及延緩失能照護計畫，推動台灣與東南亞（馬來西亞）之高齡健康老化實踐。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-3" data-i18n="about_tags_title">專業研究領域</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">運動生理學 Exercise Physiology</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">運動內分泌與肌肉激素 Myokines / Irisin</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">等速與快速動態肌力訓練 Isokinetic &amp; Rapid Strength</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">骨質密度統合分析 BMD Meta-Analysis</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">高齡高血壓與健康老化 Healthy Aging</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 text-xs font-medium border border-brand-200">心肌保護機制 Cardioprotection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Publications Section -->
+    <section id="research" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900" data-i18n="research_title">學術研究與著作目錄</h2>
+                    <p class="text-slate-600 mt-1 text-sm" data-i18n="research_subtitle">涵蓋 SCI 國際期刊、TSSCI 國內核心期刊、ECSS 國際研討會及國科會／慈濟研究計畫</p>
+                </div>
+                <!-- Search Input -->
+                <div class="w-full md:w-72">
+                    <input type="text" id="pubSearch" onkeyup="filterPublications()" placeholder="搜尋關鍵字 (如: Irisin, Zinc, ECSS, 2019)..."
+                        class="w-full px-4 py-2 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-600">
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap gap-2 mb-6" id="pubTabs">
+                <button onclick="setPubCategory('all', this)" class="tab-active px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 bg-white text-slate-700 transition">
+                    全部項目 (26)
+                </button>
+                <button onclick="setPubCategory('intl_journal', this)" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    國際期刊 SCI (8)
+                </button>
+                <button onclick="setPubCategory('dom_journal', this)" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    國內核心期刊 (8)
+                </button>
+                <button onclick="setPubCategory('conference', this)" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    國內外研討會 (6)
+                </button>
+                <button onclick="setPubCategory('grant', this)" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    研究計畫 (4)
+                </button>
+            </div>
+
+            <!-- Publications List Container -->
+            <div id="pubList" class="space-y-3"></div>
+        </div>
+    </section>
+
+    <!-- Academic Service Section -->
+    <section id="service" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900" data-i18n="service_title">學術服務與專業審查</h2>
+                <p class="text-slate-600 mt-1 text-sm" data-i18n="service_subtitle">累計 17 筆國內外學術期刊同儕審查、政府研究計畫及大專教師升等審查紀錄（2016–2026）</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1: International Peer Review -->
+                <div class="md:col-span-2 bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-slate-900">國際學術期刊審稿人 (International Peer Review)</h3>
+                        <span class="px-2.5 py-1 rounded-full bg-brand-100 text-brand-800 text-xs font-semibold">8 Journals / 11 Reviews</span>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Human Cell</span>
+                            <span class="text-xs font-mono text-slate-500">2022, 2025 (2x)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Frontiers in Nutrition</span>
+                            <span class="text-xs font-mono text-slate-500">2025</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Molecular Neurobiology</span>
+                            <span class="text-xs font-mono text-slate-500">2024</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Int. J. Phys. Educ. Fitness Sports</span>
+                            <span class="text-xs font-mono text-slate-500">2024</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Frontiers in Physiology</span>
+                            <span class="text-xs font-mono text-slate-500">2022</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Biomedical Journal</span>
+                            <span class="text-xs font-mono text-slate-500">2020</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Drug and Chemical Toxicology</span>
+                            <span class="text-xs font-mono text-slate-500">2017</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center">
+                            <span class="font-semibold italic text-slate-800">Acta Biochim. Biophys. Sin.</span>
+                            <span class="text-xs font-mono text-slate-500">2017</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex justify-between items-center sm:col-span-2">
+                            <span class="font-semibold italic text-slate-800">AM Review</span>
+                            <span class="text-xs font-mono text-slate-500">2016 (2x)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Domestic Journals & Grant/Promotion Review -->
+                <div class="space-y-6">
+                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">國內期刊審稿 (4 刊)</h3>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex justify-between border-b border-slate-200 pb-2">
+                                <span class="font-medium">大專體育</span>
+                                <span class="text-xs font-mono text-slate-500">2026</span>
+                            </li>
+                            <li class="flex justify-between border-b border-slate-200 pb-2">
+                                <span class="font-medium">臺灣體育學術研究</span>
+                                <span class="text-xs font-mono text-slate-500">2023</span>
+                            </li>
+                            <li class="flex justify-between border-b border-slate-200 pb-2">
+                                <span class="font-medium">大專體育學刊 (TSSCI)</span>
+                                <span class="text-xs font-mono text-slate-500">2019</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="font-medium">中華體育季刊</span>
+                                <span class="text-xs font-mono text-slate-500">2016</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-brand-50 rounded-2xl p-6 border border-brand-200">
+                        <h3 class="text-lg font-bold text-brand-900 mb-3">計畫與升等審查</h3>
+                        <ul class="space-y-3 text-sm text-brand-900">
+                            <li>
+                                <div class="font-semibold">國家科學及技術委員會 (NSTC)</div>
+                                <div class="text-xs text-brand-700">113年度專題研究計畫審查委員 (2023)</div>
+                            </li>
+                            <li>
+                                <div class="font-semibold">中國文化大學</div>
+                                <div class="text-xs text-brand-700">大專教師升等著作外審委員 (2020)</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching & Community Outreach Section -->
+    <section id="teaching" class="py-16 lg:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10">
+                <!-- Teaching -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Teaching &amp; Curriculum</span>
+                    <h2 class="text-2xl font-bold text-slate-900 mt-1 mb-4" data-i18n="teaching_title">課程教學與教材研發</h2>
+                    <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <h3 class="font-bold text-slate-900 text-base mb-1">運動與健康促進 / 運動處方與癌症預防</h3>
+                            <p>結合 ACSM 與 WHO 國際運動指引、運動生理實證文獻與肌肉激素防癌機制，編撰大專院校「運動與健康」通識與專業教科書。</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <h3 class="font-bold text-slate-900 text-base mb-1">翻轉體育與代間共學服務學習</h3>
+                            <p>推動「大學體育課融入指導自家長者規律運動促進身體健康」教學實踐，引導學生將課堂所學帶回家庭，落實世代健康共好。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community & International Outreach -->
+                <div id="outreach" class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Community &amp; Global Outreach</span>
+                    <h2 class="text-2xl font-bold text-slate-900 mt-1 mb-4" data-i18n="outreach_title">社區照護與國際健康推廣</h2>
+                    <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <div class="p-4 rounded-xl bg-brand-50/70 border border-brand-200">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-brand-900 text-base">衛福部預防及延緩失能照護計畫</h3>
+                                <span class="px-2 py-0.5 rounded bg-brand-700 text-white text-xs font-mono">CL-14-0028</span>
+                            </div>
+                            <p class="text-brand-900/80 mb-3">主持「長者適性運動－增力穩行尿防漏、健康老化快樂過」方案，榮獲花蓮縣衛生局新方案組第 2 名，培訓認證指導員並建置數位化前後測體適能雷達圖追蹤系統。</p>
+                            <a href="https://hlja36.github.io/Adaptive-Sports/" target="_blank" rel="noopener"
+                               class="inline-flex items-center text-xs font-semibold text-brand-700 hover:text-brand-900 underline">
+                               前往長者適性運動數位管理平台 (Adaptive-Sports Portal) →
+                            </a>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <h3 class="font-bold text-slate-900 text-base mb-1">跨國健康老化推廣（馬來西亞）</h3>
+                            <p>與慈濟大學跨領域團隊受邀前往馬來西亞（吉隆坡、馬六甲、雪蘭莪）辦理長者適性運動工作坊，將台灣社區健康老化模式輸出海外。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>
+                <p class="text-white font-semibold">運動與健康促進研究室 ｜ Exercise &amp; Promoting Health</p>
+                <p class="text-xs mt-1">慈濟大學體育教學中心 陳聰毅教授 (Prof. Tsung-I Chen, Tzu Chi University)</p>
+            </div>
+            <div class="text-xs text-slate-500">
+                © 2026 Tsung-I Chen. Hosted on GitHub Pages.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Data & Interactive Script -->
+    <script>
+        const publications = [
+            // International Journals
+            {
+                category: 'intl_journal',
+                year: '2019',
+                badge: 'SCI · IF 3.201',
+                role: 'Co-Corresponding Author',
+                title: 'Intermittent hypoxia induces autophagy to protect cardiomyocytes from endoplasmic reticulum stress and apoptosis.',
+                authors: 'Jui-Chih Chang, Wei-Fen Hu, Wen-Sen Lee, Jian-Hong Lin, Pei-Ching Ting, Huai-Ren Chang, Kun-Ruey Shieh, <strong>Tsung-I Chen*</strong> and Kun-Ta Yang*',
+                venue: 'Frontiers in Physiology, 10:955 (Aug, 2019)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2018',
+                badge: 'SCI · IF 5.055',
+                role: 'Co-Author',
+                title: 'Intermittent hypoxia-generated ROS contributes to intracellular zinc regulation that limits ischemia/reperfusion injury in adult rat cardiomyocyte.',
+                authors: 'Chih-Feng Lien, Wen-Sen Lee, I-Chieh Wang, <strong>Tsung-I Chen</strong>, Tzu-Lin Chen, Kun-Ta Yang',
+                venue: 'Journal of Molecular and Cellular Cardiology, 118, 122-132 (Mar, 2018)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2017',
+                badge: 'SCI · IF 2.492',
+                role: 'Co-Author',
+                title: 'Antifatigue properties of tanshinone IIA in mice subjected to the forced swimming test.',
+                authors: 'Chueh-Yu Lin, Yan-Shu Jhang, Shang-Chi Lai, En-Li Chen, I-Hsin Lin, Tung-Wu Chang, Yu-Wei Tseng, Vaishnavi Seenan, Jane Shiung, Ming-Hua Chen, Yun-Chen Chiang, <strong>Tsung-I Chen</strong> and Yin-Jeh Tzeng',
+                venue: 'Pharmaceutical Biology, 55(1), 2264-2269 (Nov, 2017)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2016',
+                badge: 'SCI · IF 2.776',
+                role: 'First & Corresponding Author',
+                title: 'Zinc is indispensable in exercise-induced cardioprotection against intermittent hypoxia-induced left ventricular function impairment in rats.',
+                authors: '<strong>Tsung-I Chen*</strong> and Michael Yu-Chih Chen',
+                venue: 'PLoS ONE, 12:11 (Dec, 2016)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2016',
+                badge: 'International',
+                role: 'First & Corresponding Author',
+                title: 'An overview of the effects of physical activity and exercise on cardiovascular disease prevention.',
+                authors: '<strong>Tsung-I Chen*</strong>',
+                venue: 'Adaptive Medicine, 8(4), 160-166 (Dec, 2016)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2016',
+                badge: 'SCI · IF 3.201',
+                role: 'First & Corresponding Author',
+                title: 'Exercise attenuates intermittent hypoxia-induced cardiac fibrosis associated with sodium-hydrogen exchanger-1 in rats.',
+                authors: '<strong>Tsung-I Chen*</strong> and Wei-Chia Tu',
+                venue: 'Frontiers in Physiology, 7:462, 1-12 (Oct, 2016)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2015',
+                badge: 'SCI · IF 1.108',
+                role: 'Corresponding Author',
+                title: 'Role of sodium-hydrogen exchanger-1 in the effect of exercise on intermittent hypoxia-induced left ventricular dysfunction.',
+                authors: 'Michael Yu-Chih Chen, Kun-Ta Yang, Yan-Jhih Shen, Ching-Feng Cheng, Wei-Chia Tu and <strong>Tsung-I Chen*</strong>',
+                venue: 'Chinese Journal of Physiology, 58(4), 254-262 (Aug, 2015)'
+            },
+            {
+                category: 'intl_journal',
+                year: '2014',
+                badge: 'ScienceDirect',
+                role: 'Co-Author',
+                title: 'Dose-dependent effects of isoflurane on cardiovascular function in rats.',
+                authors: 'Chiu-Fen Yang, Michael Yu-Chih Chen, <strong>Tsung-I Chen</strong> and Ching-Feng Cheng',
+                venue: 'Tzu Chi Medical Journal, 26(3), 119-122 (Sep, 2014)'
+            },
+
+            // Domestic Journals
+            {
+                category: 'dom_journal',
+                year: '2017',
+                badge: 'TSSCI · A級期刊',
+                role: '第一作者兼通訊作者',
+                title: '運動誘發鳶尾素對肥胖合併間歇性低氧引起心肌纖維化的影響。',
+                authors: '<strong>陳聰毅*</strong>、王冠捷',
+                venue: '大專體育學刊，19卷3期，272-287頁（2017年8月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2017',
+                badge: '教育學門 B級',
+                role: '共同作者',
+                title: '運動預防癌症的效益：可誘導腫瘤細胞凋亡之肌肉激素。',
+                authors: '黃森芳、<strong>陳聰毅</strong>、黃國欽',
+                venue: '大專體育，141期，52-59頁（2017年6月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2016',
+                badge: 'TSSCI · A級期刊',
+                role: '共同作者',
+                title: '麩醘胺酸補充劑對有氧舞蹈後一氧化氮與同半胱胺酸的影響。',
+                authors: '唐存愷、傳正思、何應志、陳文詮、<strong>陳聰毅</strong>、蔡佈曦',
+                venue: '大專體育學刊，19卷1期，87-98頁（2016年11月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2015',
+                badge: '教育學門 B級',
+                role: '通訊作者',
+                title: '運動對肥胖合併阻塞型睡眠呼吸中止症引發心臟功能損傷之影響：肌肉激素的角色。',
+                authors: '黃森芳、<strong>陳聰毅*</strong>',
+                venue: '大專體育，135期，67-77頁（2015年12月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2015',
+                badge: '教育學門 B級',
+                role: '共同作者',
+                title: '翻轉大學體育課的新思維。',
+                authors: '黃森芳、<strong>陳聰毅</strong>、黃國欽',
+                venue: '大專體育，134期，1-9頁（2015年9月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2015',
+                badge: '教育學門 B級',
+                role: '通訊作者',
+                title: '運動對阻塞型睡眠呼吸中止症引發心臟功能損傷之影響：鈉氫離子交換蛋白的角色。',
+                authors: '黃森芳、黃國欽、<strong>陳聰毅*</strong>',
+                venue: '中華體育季刊，29卷4期，301-310頁（2015年8月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2015',
+                badge: '教育學門 B級',
+                role: '通訊作者',
+                title: '鋅在運動促進心肌保護功能降低缺血再灌流傷害的重要性。',
+                authors: '蔡佈曦、<strong>陳聰毅*</strong>',
+                venue: '大專體育，133期，54-61頁（2015年6月）'
+            },
+            {
+                category: 'dom_journal',
+                year: '2014',
+                badge: 'TSSCI · A級期刊',
+                role: '通訊作者',
+                title: '單次運動對間歇性低氧誘發心肌微管相關蛋白1輕鏈3-II的影響。',
+                authors: '楊昆達、黃森芳、涂瑋嘉、林宏逸、<strong>陳聰毅*</strong>',
+                venue: '體育學報，47期4卷，489-502頁（2014年12月）'
+            },
+
+            // Conferences
+            {
+                category: 'conference',
+                year: '2018',
+                badge: '國內研討會 · 台北',
+                role: '第一作者兼通訊作者',
+                title: '間歇運動訓對飲食誘發肥胖鼠之學習記憶能力的影響。',
+                authors: '<strong>陳聰毅*</strong>、黃森芳、温蕙甄',
+                venue: '2018體育運動學術團體聯合年會暨學術研討會，台北市（2018年12月）'
+            },
+            {
+                category: 'conference',
+                year: '2016',
+                badge: '國際研討會 · ECSS 維也納',
+                role: 'First & Corresponding Author',
+                title: 'Role of sodium–hydrogen exchanger-1 in the effects of exercise on intermittent hypoxia-induced left ventricular cardiac fibrosis.',
+                authors: '<strong>Tsung-I Chen*</strong>, Kun-Ta Yang, Wei-Chia Tu and Tzu-Yi Yu',
+                venue: 'The 21st Annual Congress of the European College of Sport Science, Vienna, Austria (Jul 6-9, 2016)'
+            },
+            {
+                category: 'conference',
+                year: '2015',
+                badge: '國內研討會 · 高雄',
+                role: '通訊作者',
+                title: '八週傳統擊鼓運動對中年人功能性體適能的影響。',
+                authors: '陳柏叡、陳在玲、<strong>陳聰毅*</strong>',
+                venue: '2015運動訓練科學研討會，高雄市（2015年11月）'
+            },
+            {
+                category: 'conference',
+                year: '2015',
+                badge: '國際研討會 · ECSS 馬爾默',
+                role: 'Corresponding Author',
+                title: 'Role of zinc in the effect of exercise on intermittent hypoxia-induced left ventricular dysfunction.',
+                authors: 'Yu-Chih Chen, Chiu-Fen Yang, Kun-Ta Yang, Wei-Chia Tu, Tzu-Yi Yu and <strong>Tsung-I Chen*</strong>',
+                venue: 'The 20th Annual Congress of the European College of Sport Science, Malmo, Sweden (Jun, 2015)'
+            },
+            {
+                category: 'conference',
+                year: '2014',
+                badge: '研討會全文 · 花蓮',
+                role: '共同作者',
+                title: '大學體育課融入指導自家長者規律運動促進身體健康之成效。',
+                authors: '黃森芳、<strong>陳聰毅</strong>、溫蕙甄、張木山、王心怡、王英春',
+                venue: '2014 Conference on Teaching Excellence，花蓮（2014年10月）'
+            },
+            {
+                category: 'conference',
+                year: '2014',
+                badge: '國際研討會 · ECSS 阿姆斯特丹',
+                role: 'Corresponding Author',
+                title: 'Effects of exercise on intermittent hypoxia-induced LC3-II expression in rat left ventricle.',
+                authors: 'Kun-Ta Yang, Sen-Fang Huang, Wei-Chia Tu, Hung-Yi Lin and <strong>Tsung-I Chen*</strong>',
+                venue: 'The 19th Annual Congress of the European College of Sport Science, Amsterdam, The Netherlands (Jul, 2014)'
+            },
+
+            // Grants
+            {
+                category: 'grant',
+                year: '2016–2018',
+                badge: '慈濟醫療志業計畫',
+                role: '計畫主持人 (PI)',
+                title: '探討運動誘發肌肉激素影響發炎鼠/肥胖鼠認知功能之機轉',
+                authors: '<strong>陳聰毅</strong>',
+                venue: '慈濟醫療志業任務導向之跨院校合作研究計畫 (TCMMP105-03-03)'
+            },
+            {
+                category: 'grant',
+                year: '2015',
+                badge: '科技部專題計畫',
+                role: '計畫主持人 (PI)',
+                title: '運動對肥胖合併阻塞型睡眠呼吸中止症引發心肌纖維化之影響：探討骨骼肌分泌肌肉激素的角色',
+                authors: '<strong>陳聰毅</strong>',
+                venue: '科技部104年專題研究計畫 (MOST 104-2410-H-320-003)'
+            },
+            {
+                category: 'grant',
+                year: '2015',
+                badge: '慈濟基金會計畫',
+                role: '計畫主持人 (PI)',
+                title: '探討右美沙芬影響大鼠心臟收縮力的機制',
+                authors: '<strong>陳聰毅</strong>',
+                venue: '慈濟基金會104年專題研究計畫 (TCRPP104014)'
+            },
+            {
+                category: 'grant',
+                year: '2014',
+                badge: '科技部專題計畫',
+                role: '計畫主持人 (PI)',
+                title: '運動對阻塞型睡眠呼吸中止症引起心肌纖維化的影響：鈉氫離子交換蛋白1之重要性及其機制探討',
+                authors: '<strong>陳聰毅</strong>',
+                venue: '科技部103年專題研究計畫 (MOST 103-2410-H-320-009)'
+            }
+        ];
+
+        let currentCategory = 'all';
+
+        function renderPublications() {
+            const container = document.getElementById('pubList');
+            const query = document.getElementById('pubSearch').value.toLowerCase().trim();
+
+            const filtered = publications.filter(item => {
+                const matchCat = currentCategory === 'all' || item.category === currentCategory;
+                const text = `${item.year} ${item.title} ${item.authors} ${item.venue} ${item.badge}`.toLowerCase();
+                const matchQuery = !query || text.includes(query);
+                return matchCat && matchQuery;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<div class="bg-white p-8 rounded-xl border border-slate-200 text-center text-slate-500 text-sm">找不到符合關鍵字的項目，請嘗試其他搜尋詞。</div>`;
+                return;
+            }
+
+            container.innerHTML = filtered.map(item => `
+                <div class="bg-white p-5 rounded-xl border border-slate-200 hover:border-brand-400 transition shadow-sm">
+                    <div class="flex flex-wrap items-center gap-2 mb-2">
+                        <span class="px-2.5 py-0.5 rounded bg-slate-800 text-white text-xs font-mono font-semibold">${item.year}</span>
+                        <span class="px-2.5 py-0.5 rounded bg-brand-50 text-brand-800 border border-brand-200 text-xs font-medium">${item.badge}</span>
+                        <span class="px-2.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-medium">${item.role}</span>
+                    </div>
+                    <h3 class="font-semibold text-slate-900 text-base leading-snug mb-1.5">${item.title}</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mb-1">${item.authors}</p>
+                    <p class="text-xs sm:text-sm text-brand-700 font-medium">${item.venue}</p>
+                </div>
+            `).join('');
+        }
+
+        function setPubCategory(cat, btn) {
+            currentCategory = cat;
+            document.querySelectorAll('#pubTabs button').forEach(b => b.classList.remove('tab-active'));
+            btn.classList.add('tab-active');
+            renderPublications();
+        }
+
+        function filterPublications() {
+            renderPublications();
+        }
+
+        function toggleFontSize() {
+            document.body.classList.toggle('large-text');
+            const btn = document.getElementById('fontToggle');
+            btn.textContent = document.body.classList.contains('large-text') ? 'A-' : 'A+';
+        }
+
+        // Bilingual Dictionary
+        const i18n = {
+            zh: {
+                nav_title: '運動與健康促進',
+                nav_about: '關於教授',
+                nav_research: '學術研究',
+                nav_service: '學術服務',
+                nav_teaching: '課程教學',
+                nav_outreach: '社區與國際推廣',
+                hero_badge: '慈濟大學體育教學中心 ｜ Center for Physical Education, Tzu Chi University',
+                hero_headline: '從運動生理實證到高齡健康老化',
+                hero_subheadline: 'Translating Exercise Physiology & Muscle Science into Evidence-Based Health Promotion and Healthy Aging.',
+                hero_cta_research: '瀏覽學術著作與計畫',
+                hero_cta_portal: '長者適性運動數位管理系統',
+                stat_papers: 'SCI / TSSCI 國內外期刊論文',
+                stat_reviews: '國際與國內期刊／計畫審查',
+                stat_ecss: '連續獲選歐洲運動科學年會發表',
+                stat_mohw: '衛福部延緩失能方案主持人',
+                about_affiliation: '慈濟大學 體育教學中心 教授（曾任中心主任）<br>慈濟大學醫學科學研究所博士',
+                about_heading: '學術簡介與研究主軸',
+                about_bio: '陳聰毅教授致力於將基礎運動生理學與分子細胞機制轉化為臨床與社區健康促進實務。早期研究聚焦於間歇性低氧、睡眠呼吸中止症與心肌纖維化之運動保護機制（包含鈉氫離子交換蛋白 NHE-1、細胞內鋅離子調控及肌肉激素 Irisin）；近年則深耕高齡者等速與快速動態肌力訓練、高血壓血壓調控、骨質密度（BMD）統合分析，並主持衛福部「長者適性運動」預防及延緩失能照護計畫，推動台灣與東南亞（馬來西亞）之高齡健康老化實踐。',
+                about_tags_title: '專業研究領域',
+                research_title: '學術研究與著作目錄',
+                research_subtitle: '涵蓋 SCI 國際期刊、TSSCI 國內核心期刊、ECSS 國際研討會及國科會／慈濟研究計畫',
+                service_title: '學術服務與專業審查',
+                service_subtitle: '累計 17 筆國內外學術期刊同儕審查、政府研究計畫及大專教師升等審查紀錄（2016–2026）',
+                teaching_title: '課程教學與教材研發',
+                outreach_title: '社區照護與國際健康推廣'
+            },
+            en: {
+                nav_title: 'Exercise & Promoting Health',
+                nav_about: 'About',
+                nav_research: 'Research',
+                nav_service: 'Academic Service',
+                nav_teaching: 'Teaching',
+                nav_outreach: 'Outreach',
+                hero_badge: 'Center for Physical Education, Tzu Chi University, Taiwan',
+                hero_headline: 'Translating Exercise Physiology into Healthy Aging',
+                hero_subheadline: 'Bridging molecular exercise science, isokinetic muscle training, and community-based geriatric health promotion.',
+                hero_cta_research: 'Explore Publications & Grants',
+                hero_cta_portal: 'Adaptive Sports Portal',
+                stat_papers: 'SCI & TSSCI Refereed Articles',
+                stat_reviews: 'Journal, Grant & Faculty Reviews',
+                stat_ecss: 'European College of Sport Science Presentations',
+                stat_mohw: 'MOHW Healthy Aging Program Director',
+                about_affiliation: 'Professor & Former Director, Center for Physical Education, Tzu Chi University<br>Ph.D., Institute of Medical Sciences, Tzu Chi University',
+                about_heading: 'Biography & Research Focus',
+                about_bio: 'Prof. Tsung-I Chen focuses on translating fundamental exercise physiology and cellular mechanisms into clinical and community health promotion. His research spans exercise-induced cardioprotection against intermittent hypoxia (NHE-1, intracellular zinc, and myokine irisin), isokinetic and rapid dynamic resistance training for older adults with hypertension, bone mineral density (BMD) meta-analyses, and international geriatric adaptive exercise outreach.',
+                about_tags_title: 'Research Specialties',
+                research_title: 'Publications & Funded Grants',
+                research_subtitle: 'Peer-reviewed SCI/TSSCI journals, ECSS international conferences, and NSTC/Tzu Chi grants',
+                service_title: 'Academic Service & Peer Review',
+                service_subtitle: '17 documented peer reviews across international/domestic journals, NSTC grants, and faculty promotions (2016–2026)',
+                teaching_title: 'Courses & Curriculum Innovation',
+                outreach_title: 'Community & International Outreach'
+            }
+        };
+
+        let currentLang = 'zh';
+        function toggleLanguage() {
+            currentLang = currentLang === 'zh' ? 'en' : 'zh';
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[currentLang][key]) {
+                    el.innerHTML = i18n[currentLang][key];
+                }
+            });
+        }
+
+        // Initialize
+        renderPublications();
+    </script>
+</body>
+</html>
